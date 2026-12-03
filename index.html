@@ -1,0 +1,1469 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>村乱根壮_乡村悬疑短剧_乡土群像剧集</title>
+<meta name="description" content="村乱根壮是一档乡土悬疑短剧品牌，提供剧集分集看点、人物关系梳理、案件线索解析、幕后创作访谈与观众讨论精选，适合喜欢乡村悬疑与群像叙事的观众追看。">
+<meta name="keywords" content="乡村悬疑短剧,乡土群像剧集,分集看点解析,人物关系梳理,案件线索梳理">
+<style>
+:root{
+  --bg:#f4efe6;
+  --bg-deep:#e9e0d1;
+  --panel:#fffdf8;
+  --ink:#22201c;
+  --ink-soft:#4a453d;
+  --ink-mute:#7c7468;
+  --line:#d8cdb9;
+  --line-soft:#e7dfd0;
+  --brand:#5d3b1f;
+  --brand-2:#8a5a2b;
+  --accent:#a8341f;
+  --accent-soft:#f3ded4;
+  --green:#3f5c3a;
+  --green-soft:#e2ead9;
+  --gold:#b98a2f;
+  --radius:10px;
+  --radius-sm:6px;
+  --shadow:0 2px 10px rgba(65,45,20,.08);
+  --shadow-lg:0 10px 30px rgba(65,45,20,.14);
+  --sticky-h:104px;
+  --maxw:1320px;
+  --font:"Noto Serif SC","Songti SC","STSong",Georgia,"Microsoft YaHei",serif;
+  --font-sans:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--sticky-h) + 12px)}
+body{
+  margin:0;
+  font-family:var(--font-sans);
+  color:var(--ink);
+  background:
+    radial-gradient(1200px 500px at 12% -10%, #fbf6ec 0%, transparent 60%),
+    radial-gradient(900px 420px at 88% 0%, #f0e5d2 0%, transparent 55%),
+    var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+}
+h1,h2,h3,h4{font-family:var(--font);line-height:1.35;margin:0}
+p{margin:0 0 12px}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{color:var(--accent)}
+img{display:block;max-width:100%}
+ul,ol{margin:0 0 12px;padding-left:20px}
+li{margin:4px 0}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:4px}
+
+/* ===== 吸顶公告条 + 页头 ===== */
+.sticky-wrap{
+  position:sticky;top:0;z-index:60;
+}
+.announce{
+  background:linear-gradient(90deg,#3a2413,#5d3b1f 40%,#7a4d24);
+  color:#f7ecd9;
+  font-size:13px;
+  letter-spacing:.02em;
+}
+.announce-inner{
+  max-width:var(--maxw);margin:0 auto;padding:7px 22px;
+  display:flex;align-items:center;gap:12px;
+}
+.announce .dot{
+  width:7px;height:7px;border-radius:50%;background:#f0c26a;flex:none;
+  box-shadow:0 0 0 4px rgba(240,194,106,.18);
+}
+.announce strong{color:#ffd98f;font-weight:600}
+.announce a{color:#ffe6b8;text-decoration:underline;text-underline-offset:3px}
+.announce .marq{
+  overflow:hidden;white-space:nowrap;text-overflow:ellipsis;flex:1;min-width:0;
+}
+.site-header{
+  background:rgba(255,253,248,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+  box-shadow:0 1px 0 rgba(255,255,255,.7) inset;
+}
+.header-inner{
+  max-width:var(--maxw);margin:0 auto;padding:12px 22px;
+  display:flex;align-items:center;gap:22px;
+}
+.brand{display:flex;align-items:center;gap:11px;flex:none}
+.brand-mark{width:42px;height:42px;flex:none}
+.brand-text{display:flex;flex-direction:column;line-height:1.15}
+.brand-name{font-family:var(--font);font-size:22px;font-weight:700;letter-spacing:.14em;color:var(--brand)}
+.brand-sub{font-size:10.5px;letter-spacing:.28em;color:var(--ink-mute);text-transform:uppercase}
+.main-nav{display:flex;gap:4px;flex-wrap:wrap;margin-left:6px}
+.main-nav a{
+  font-size:14px;color:var(--ink-soft);padding:6px 11px;border-radius:999px;
+  transition:.18s;white-space:nowrap;
+}
+.main-nav a:hover{background:var(--bg-deep);color:var(--brand)}
+.header-tools{margin-left:auto;display:flex;align-items:center;gap:10px}
+.search-box{
+  display:flex;align-items:center;gap:6px;
+  background:var(--bg-deep);border:1px solid var(--line);
+  border-radius:999px;padding:4px 6px 4px 12px;
+}
+.search-box input{
+  border:0;background:transparent;font-family:var(--font-sans);font-size:13px;
+  width:132px;color:var(--ink);outline:none;padding:3px 0;
+}
+.search-box input::placeholder{color:var(--ink-mute)}
+.search-box button{
+  border:0;background:var(--brand);color:#fff;border-radius:999px;
+  font-size:12.5px;padding:5px 12px;cursor:pointer;font-family:var(--font-sans);
+}
+.search-box button:hover{background:var(--accent)}
+.search-feedback{
+  max-width:var(--maxw);margin:0 auto;padding:0 22px 10px;
+  font-size:12.5px;color:var(--accent);display:none;
+}
+.search-feedback.show{display:block}
+.btn-ghost{
+  font-size:13px;border:1px solid var(--line);border-radius:999px;
+  padding:6px 14px;color:var(--brand);background:var(--panel);white-space:nowrap;
+}
+.btn-ghost:hover{border-color:var(--brand-2);color:var(--accent)}
+
+/* ===== 布局 ===== */
+.container{max-width:var(--maxw);margin:0 auto;padding:0 22px}
+.layout{
+  display:grid;
+  grid-template-columns:178px minmax(0,1fr) 254px;
+  gap:26px;
+  align-items:start;
+  padding:26px 0 10px;
+}
+
+/* ===== 首屏 ===== */
+.hero{
+  position:relative;
+  overflow:hidden;
+  background:
+    linear-gradient(140deg,#2c1b0d 0%,#4a2f18 45%,#6b4522 100%);
+  color:#f6ead6;
+  border-radius:16px;
+  margin-top:22px;
+  box-shadow:var(--shadow-lg);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:
+    radial-gradient(600px 260px at 82% 18%, rgba(240,194,106,.22), transparent 62%),
+    repeating-linear-gradient(115deg, rgba(255,255,255,.028) 0 2px, transparent 2px 7px);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:2;
+  display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);
+  gap:30px;padding:40px 38px 38px;
+}
+.hero-eyebrow{
+  display:inline-flex;align-items:center;gap:8px;
+  font-size:12px;letter-spacing:.22em;color:#e5c48c;
+  border:1px solid rgba(229,196,140,.4);border-radius:999px;padding:4px 13px;
+  margin-bottom:16px;
+}
+.hero h1{
+  font-size:clamp(34px,4.6vw,54px);
+  letter-spacing:.1em;
+  margin:0 0 16px;
+  color:#fff8ea;
+  text-shadow:0 2px 18px rgba(0,0,0,.28);
+}
+.hero-desc{
+  font-size:15px;line-height:1.85;color:#e8d9c0;max-width:34em;margin-bottom:20px;
+}
+.hero-desc b{color:#ffd98f;font-weight:600}
+.hero-meta{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.chip{
+  font-size:12px;border:1px solid rgba(246,234,214,.32);border-radius:999px;
+  padding:3px 11px;color:#f0e2c9;background:rgba(255,255,255,.05);
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px}
+.btn{
+  display:inline-flex;align-items:center;gap:7px;
+  font-size:14px;padding:9px 20px;border-radius:999px;border:1px solid transparent;
+  transition:.18s;font-family:var(--font-sans);
+}
+.btn-primary{background:#e0a94a;color:#2c1b0d;font-weight:600}
+.btn-primary:hover{background:#f3c470;color:#2c1b0d}
+.btn-outline{border-color:rgba(246,234,214,.45);color:#f6ead6;background:transparent}
+.btn-outline:hover{border-color:#ffd98f;color:#ffd98f}
+.hero-visual{
+  position:relative;min-height:260px;display:flex;align-items:center;justify-content:center;
+}
+.hero-visual svg{width:100%;height:auto;max-width:340px;filter:drop-shadow(0 14px 26px rgba(0,0,0,.35))}
+.hero-stats{
+  position:relative;z-index:2;
+  display:grid;grid-template-columns:repeat(4,1fr);
+  border-top:1px solid rgba(246,234,214,.16);
+  background:rgba(0,0,0,.16);
+}
+.hero-stats div{padding:13px 18px;border-right:1px solid rgba(246,234,214,.1)}
+.hero-stats div:last-child{border-right:0}
+.hero-stats span{display:block;font-size:11px;letter-spacing:.14em;color:#c8b190}
+.hero-stats strong{font-family:var(--font);font-size:19px;color:#ffe6b8;font-weight:700}
+
+/* ===== 左侧频道栏 ===== */
+.side-left{position:sticky;top:calc(var(--sticky-h) + 14px)}
+.panel{
+  background:var(--panel);
+  border:1px solid var(--line);
+  border-radius:var(--radius);
+  box-shadow:var(--shadow);
+}
+.panel-head{
+  display:flex;align-items:center;justify-content:space-between;gap:8px;
+  padding:12px 15px;border-bottom:1px solid var(--line-soft);
+}
+.panel-head h3{font-size:14px;letter-spacing:.12em;color:var(--brand)}
+.panel-head .more{font-size:11.5px;color:var(--ink-mute)}
+.channels{padding:8px}
+.channels a{
+  display:flex;align-items:center;justify-content:space-between;gap:8px;
+  padding:7px 10px;border-radius:var(--radius-sm);font-size:13.5px;color:var(--ink-soft);
+  transition:.15s;
+}
+.channels a:hover{background:var(--bg-deep);color:var(--brand)}
+.channels a .cnt{font-size:11px;color:var(--ink-mute);font-variant-numeric:tabular-nums}
+.channels a.active{background:var(--accent-soft);color:var(--accent);font-weight:600}
+.side-note{
+  margin-top:14px;padding:14px 15px;font-size:12.5px;color:var(--ink-mute);
+  line-height:1.7;background:var(--green-soft);border:1px solid #cfdcc2;border-radius:var(--radius);
+}
+.side-note strong{color:var(--green);display:block;margin-bottom:4px;font-size:12.5px;letter-spacing:.08em}
+
+/* ===== 主区通用 ===== */
+.main-col{min-width:0}
+.section{
+  background:var(--panel);
+  border:1px solid var(--line);
+  border-radius:var(--radius);
+  padding:22px 24px 24px;
+  margin-bottom:24px;
+  box-shadow:var(--shadow);
+  scroll-margin-top:calc(var(--sticky-h) + 12px);
+}
+.section-head{
+  display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;
+  padding-bottom:12px;margin-bottom:18px;
+  border-bottom:1px solid var(--line-soft);
+}
+.section-head h2{
+  font-size:20px;letter-spacing:.06em;color:var(--brand);
+  display:flex;align-items:center;gap:9px;
+}
+.section-head h2::before{
+  content:"";width:5px;height:19px;border-radius:2px;
+  background:linear-gradient(180deg,var(--accent),var(--gold));flex:none;
+}
+.section-head .sub{font-size:12.5px;color:var(--ink-mute);letter-spacing:.04em}
+.section-head .lead-in{margin-left:auto;font-size:12.5px;color:var(--ink-mute)}
+.eyebrow{font-size:11.5px;letter-spacing:.2em;color:var(--accent);font-weight:600;text-transform:uppercase}
+
+/* 概览正文 */
+.overview-text{font-size:14.5px;color:var(--ink-soft);columns:2;column-gap:34px}
+.overview-text p{margin:0 0 12px;break-inside:avoid}
+.overview-text p:first-child::first-letter{
+  font-family:var(--font);font-size:38px;float:left;line-height:1;
+  padding:4px 8px 0 0;color:var(--accent);font-weight:700;
+}
+.overview-facts{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:18px;
+}
+.fact{
+  background:var(--bg-deep);border-radius:var(--radius-sm);padding:12px 14px;
+  border-left:3px solid var(--gold);
+}
+.fact b{display:block;font-size:12px;letter-spacing:.1em;color:var(--brand);margin-bottom:3px}
+.fact span{font-size:13px;color:var(--ink-soft)}
+
+/* 精选卡片 */
+.card-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.card{
+  background:var(--panel);
+  border:1px solid var(--line-soft);
+  border-radius:var(--radius);
+  overflow:hidden;
+  display:flex;flex-direction:column;
+  transition:.2s;
+}
+.card:hover{transform:translateY(-3px);box-shadow:var(--shadow-lg);border-color:var(--line)}
+.card-cover{position:relative;aspect-ratio:4/3;background:var(--bg-deep)}
+.card-cover img{width:100%;height:100%;object-fit:cover}
+.card-tag{
+  position:absolute;top:9px;left:9px;font-size:11px;padding:2px 9px;border-radius:999px;
+  background:rgba(44,27,13,.82);color:#ffd98f;letter-spacing:.06em;
+}
+.card-ep{
+  position:absolute;bottom:9px;right:9px;font-size:11px;padding:2px 8px;border-radius:4px;
+  background:rgba(255,253,248,.9);color:var(--brand);font-variant-numeric:tabular-nums;
+}
+.card-body{padding:13px 14px 15px;display:flex;flex-direction:column;flex:1}
+.card-body h3{font-size:15.5px;color:var(--ink);margin-bottom:6px;letter-spacing:.03em}
+.card-body p{font-size:12.8px;color:var(--ink-mute);line-height:1.68;margin:0 0 10px;flex:1}
+.card-tags{display:flex;flex-wrap:wrap;gap:5px;margin-bottom:9px}
+.mini-tag{font-size:11px;background:var(--bg-deep);color:var(--ink-soft);border-radius:3px;padding:1px 7px}
+.card-foot{
+  display:flex;align-items:center;justify-content:space-between;gap:8px;
+  font-size:11.5px;color:var(--ink-mute);border-top:1px dashed var(--line-soft);padding-top:9px;
+}
+.heat{display:inline-flex;align-items:center;gap:4px;color:var(--accent);font-weight:600}
+.heat::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--accent)}
+
+/* 最新更新列表 */
+.update-list{list-style:none;padding:0;margin:0;display:flex;flex-direction:column}
+.update-list li{
+  display:grid;grid-template-columns:74px minmax(0,1fr) auto;gap:14px;align-items:start;
+  padding:11px 2px;border-bottom:1px dashed var(--line-soft);margin:0;
+}
+.update-list li:last-child{border-bottom:0}
+.up-time{font-size:11.5px;color:var(--ink-mute);font-variant-numeric:tabular-nums;letter-spacing:.02em;padding-top:2px}
+.up-title{font-size:14px;color:var(--ink);font-weight:600;margin-bottom:2px}
+.up-title:hover{color:var(--accent)}
+.up-desc{font-size:12.5px;color:var(--ink-mute);line-height:1.6}
+.up-badge{
+  font-size:11px;border-radius:999px;padding:2px 9px;white-space:nowrap;align-self:center;
+  background:var(--green-soft);color:var(--green);
+}
+.up-badge.hot{background:var(--accent-soft);color:var(--accent)}
+.up-badge.new{background:#e8eef7;color:#3a5a8c}
+
+/* 分类入口 */
+.cat-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.cat-item{
+  display:block;text-align:left;padding:14px 15px;border-radius:var(--radius-sm);
+  background:var(--bg-deep);border:1px solid transparent;transition:.18s;cursor:pointer;
+  font-family:var(--font-sans);color:var(--ink);
+}
+.cat-item:hover{border-color:var(--brand-2);background:#f7eddc}
+.cat-item b{display:block;font-size:14px;color:var(--brand);margin-bottom:3px;letter-spacing:.05em}
+.cat-item span{font-size:11.8px;color:var(--ink-mute);line-height:1.55;display:block}
+.cat-item.active{background:var(--accent-soft);border-color:var(--accent)}
+.cat-item.active b{color:var(--accent)}
+.filter-bar{
+  display:flex;align-items:center;gap:10px;flex-wrap:wrap;
+  margin-bottom:14px;font-size:12.5px;color:var(--ink-mute);
+}
+.filter-bar .pill{
+  border:1px solid var(--line);background:var(--panel);border-radius:999px;
+  padding:3px 12px;font-size:12px;cursor:pointer;color:var(--ink-soft);font-family:var(--font-sans);
+}
+.filter-bar .pill.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-empty{
+  display:none;padding:26px;text-align:center;font-size:13.5px;color:var(--ink-mute);
+  background:var(--bg-deep);border-radius:var(--radius-sm);
+}
+.filter-empty.show{display:block}
+
+/* 深度解析 */
+.article-body{font-size:14.5px;color:var(--ink-soft);line-height:1.9;max-width:44em}
+.article-body h3{
+  font-size:16.5px;color:var(--brand);margin:22px 0 8px;
+  padding-left:11px;border-left:3px solid var(--gold);letter-spacing:.04em;
+}
+.article-body h3:first-child{margin-top:0}
+.article-body p{margin:0 0 12px}
+.article-body ul{padding-left:20px;margin:0 0 12px}
+.article-body li{margin:5px 0}
+.article-body strong{color:var(--ink)}
+.pull-quote{
+  margin:18px 0;padding:14px 18px;background:var(--green-soft);
+  border-left:4px solid var(--green);border-radius:0 var(--radius-sm) var(--radius-sm) 0;
+  font-family:var(--font);font-size:15px;color:#2c3d28;line-height:1.8;
+}
+.compare-table{width:100%;border-collapse:collapse;font-size:13px;margin:14px 0 6px}
+.compare-table th,.compare-table td{
+  border:1px solid var(--line-soft);padding:9px 11px;text-align:left;vertical-align:top;
+}
+.compare-table th{background:var(--bg-deep);color:var(--brand);font-weight:600;font-size:12.5px;letter-spacing:.04em}
+.compare-table td{color:var(--ink-soft);line-height:1.65}
+
+/* 指南步骤 */
+.steps{display:grid;gap:12px;counter-reset:step}
+.step{
+  display:grid;grid-template-columns:38px minmax(0,1fr);gap:14px;
+  background:var(--bg-deep);border-radius:var(--radius-sm);padding:13px 16px;
+}
+.step::before{
+  counter-increment:step;content:counter(step,decimal-leading-zero);
+  font-family:var(--font);font-size:19px;color:var(--accent);font-weight:700;
+  line-height:1.3;
+}
+.step h4{font-size:14.5px;color:var(--brand);margin-bottom:3px}
+.step p{font-size:13px;color:var(--ink-mute);margin:0;line-height:1.7}
+
+/* FAQ */
+.faq-list{display:flex;flex-direction:column;gap:9px}
+details.faq{
+  border:1px solid var(--line-soft);border-radius:var(--radius-sm);
+  background:var(--panel);overflow:hidden;
+}
+details.faq[open]{border-color:var(--line);box-shadow:var(--shadow)}
+details.faq summary{
+  cursor:pointer;padding:12px 16px;font-size:14px;color:var(--ink);font-weight:600;
+  list-style:none;display:flex;align-items:center;gap:10px;
+}
+details.faq summary::-webkit-details-marker{display:none}
+details.faq summary::before{
+  content:"?";flex:none;width:19px;height:19px;border-radius:50%;
+  background:var(--accent-soft);color:var(--accent);font-size:12px;font-weight:700;
+  display:flex;align-items:center;justify-content:center;font-family:var(--font-sans);
+}
+details.faq[open] summary::before{background:var(--accent);color:#fff;content:"!"}
+details.faq summary::after{
+  content:"+";margin-left:auto;color:var(--ink-mute);font-size:16px;font-weight:400;
+}
+details.faq[open] summary::after{content:"−"}
+.faq-answer{padding:0 16px 14px 45px;font-size:13.3px;color:var(--ink-mute);line-height:1.8}
+.faq-answer p{margin:0 0 8px}
+.faq-answer p:last-child{margin-bottom:0}
+
+/* 评论 */
+.comments{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.comment{
+  background:var(--panel);border:1px solid var(--line-soft);border-radius:var(--radius-sm);
+  padding:12px 14px;
+}
+.comment-head{display:flex;align-items:center;gap:8px;margin-bottom:6px}
+.avatar{
+  width:26px;height:26px;border-radius:50%;flex:none;
+  display:flex;align-items:center;justify-content:center;
+  font-size:12px;font-weight:700;color:#fff;font-family:var(--font);
+}
+.comment-name{font-size:12.8px;color:var(--brand);font-weight:600}
+.comment-ep{font-size:11px;color:var(--ink-mute);margin-left:auto}
+.comment p{font-size:12.8px;color:var(--ink-soft);margin:0;line-height:1.7}
+
+/* 资讯 */
+.news-list{display:flex;flex-direction:column;gap:14px}
+.news-item{
+  display:grid;grid-template-columns:120px minmax(0,1fr);gap:16px;
+  padding-bottom:14px;border-bottom:1px dashed var(--line-soft);
+}
+.news-item:last-child{border-bottom:0;padding-bottom:0}
+.news-item img{width:120px;height:80px;object-fit:cover;border-radius:var(--radius-sm);background:var(--bg-deep)}
+.news-body h4{font-size:14.5px;color:var(--ink);margin-bottom:4px}
+.news-body h4:hover{color:var(--accent)}
+.news-date{font-size:11.5px;color:var(--ink-mute);letter-spacing:.05em;margin-bottom:4px;display:block}
+.news-body p{font-size:12.8px;color:var(--ink-mute);margin:0;line-height:1.65}
+
+/* 相关推荐标签 */
+.tag-cloud{display:flex;flex-wrap:wrap;gap:9px}
+.tag-cloud a{
+  font-size:13px;padding:5px 14px;border-radius:999px;
+  border:1px solid var(--line);background:var(--bg-deep);color:var(--ink-soft);
+  transition:.16s;
+}
+.tag-cloud a:hover{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* 榜单 */
+.rank-list{list-style:none;padding:0;margin:0;counter-reset:rank}
+.rank-list li{
+  counter-increment:rank;display:grid;grid-template-columns:30px minmax(0,1fr) auto;gap:12px;
+  align-items:center;padding:10px 2px;border-bottom:1px dashed var(--line-soft);margin:0;
+}
+.rank-list li:last-child{border-bottom:0}
+.rank-list li::before{
+  content:counter(rank);font-family:var(--font);font-size:16px;font-weight:700;
+  color:var(--ink-mute);text-align:center;
+}
+.rank-list li:nth-child(-n+3)::before{color:var(--accent)}
+.rank-title{font-size:13.8px;color:var(--ink);font-weight:600}
+.rank-sub{font-size:11.8px;color:var(--ink-mute)}
+.rank-score{font-size:13px;color:var(--gold);font-weight:700;font-variant-numeric:tabular-nums;font-family:var(--font)}
+
+/* 时间线 */
+.timeline{position:relative;padding-left:26px;margin:0;list-style:none}
+.timeline::before{content:"";position:absolute;left:7px;top:6px;bottom:6px;width:2px;background:var(--line)}
+.timeline li{position:relative;padding:0 0 16px;margin:0}
+.timeline li:last-child{padding-bottom:0}
+.timeline li::before{
+  content:"";position:absolute;left:-24px;top:7px;width:9px;height:9px;border-radius:50%;
+  background:var(--panel);border:2px solid var(--brand-2);
+}
+.timeline time{font-size:11.5px;color:var(--accent);letter-spacing:.06em;font-variant-numeric:tabular-nums}
+.timeline h4{font-size:14px;color:var(--ink);margin:2px 0 3px}
+.timeline p{font-size:12.6px;color:var(--ink-mute);margin:0;line-height:1.65}
+
+/* ===== 右侧辅助栏 ===== */
+.side-right{position:sticky;top:calc(var(--sticky-h) + 14px);display:flex;flex-direction:column;gap:16px}
+.side-block{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden}
+.side-block .panel-head{padding:11px 14px}
+.side-list{list-style:none;padding:6px 8px 10px;margin:0}
+.side-list li{margin:0}
+.side-list a{
+  display:flex;gap:10px;align-items:flex-start;padding:8px;border-radius:var(--radius-sm);
+  font-size:13px;color:var(--ink-soft);line-height:1.5;transition:.15s;
+}
+.side-list a:hover{background:var(--bg-deep);color:var(--brand)}
+.side-num{
+  flex:none;width:18px;height:18px;border-radius:4px;background:var(--bg-deep);
+  display:flex;align-items:center;justify-content:center;font-size:11px;
+  color:var(--ink-mute);font-weight:700;margin-top:1px;
+}
+.side-list li:nth-child(-n+3) .side-num{background:var(--accent);color:#fff}
+.side-list .meta{display:block;font-size:11px;color:var(--ink-mute);margin-top:1px}
+.hot-words{display:flex;flex-wrap:wrap;gap:7px;padding:12px 14px 14px}
+.hot-words a{
+  font-size:12px;padding:3px 10px;border-radius:999px;background:var(--bg-deep);
+  color:var(--ink-soft);
+}
+.hot-words a:hover{background:var(--accent-soft);color:var(--accent)}
+.side-cta{padding:15px 16px;background:linear-gradient(150deg,#4a2f18,#6b4522);color:#f0e2c9}
+.side-cta h4{font-size:14px;color:#ffd98f;margin-bottom:6px;letter-spacing:.06em}
+.side-cta p{font-size:12.3px;line-height:1.7;color:#e3d2b6;margin-bottom:10px}
+.side-cta .btn{font-size:12.5px;padding:6px 15px;background:#e0a94a;color:#2c1b0d;font-weight:600}
+.side-cta .btn:hover{background:#f3c470;color:#2c1b0d}
+
+/* ===== 页尾 ===== */
+.site-footer{
+  margin-top:14px;background:linear-gradient(160deg,#2c1b0d,#3f2712 60%,#4a2f18);
+  color:#d9c9ae;padding:38px 0 22px;
+}
+.footer-inner{max-width:var(--maxw);margin:0 auto;padding:0 22px}
+.footer-top{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:28px;padding-bottom:26px;border-bottom:1px solid rgba(217,201,174,.18)}
+.footer-brand .brand-name{color:#ffd98f;font-size:21px;letter-spacing:.14em}
+.footer-brand .brand-sub{color:#a8916f}
+.footer-brand p{font-size:12.8px;color:#bda98a;line-height:1.8;margin:10px 0 0;max-width:30em}
+.footer-col h4{font-size:13px;color:#f0dfc0;letter-spacing:.1em;margin-bottom:10px}
+.footer-col a{display:block;font-size:12.5px;color:#bda98a;padding:3px 0}
+.footer-col a:hover{color:#ffd98f}
+.footer-bottom{
+  display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center;
+  padding-top:16px;font-size:11.8px;color:#9b8768;line-height:1.7;
+}
+.footer-bottom .note{max-width:62em}
+
+/* ===== 返回顶部 ===== */
+.to-top{
+  position:fixed;right:18px;bottom:18px;z-index:50;
+  width:42px;height:42px;border-radius:50%;border:1px solid var(--line);
+  background:var(--panel);color:var(--brand);font-size:16px;cursor:pointer;
+  box-shadow:var(--shadow-lg);display:none;align-items:center;justify-content:center;
+}
+.to-top.show{display:flex}
+.to-top:hover{background:var(--brand);color:#fff;border-color:var(--brand)}
+
+/* ===== 响应式 ===== */
+@media (max-width:1180px){
+  .layout{grid-template-columns:164px minmax(0,1fr) 230px;gap:20px}
+  .card-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .cat-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .footer-top{grid-template-columns:1.3fr 1fr 1fr}
+}
+@media (max-width:1024px){
+  :root{--sticky-h:100px}
+  .layout{grid-template-columns:minmax(0,1fr) 250px;gap:20px}
+  .side-left{
+    grid-column:1 / -1;position:static;
+  }
+  .side-left .panel{padding:0}
+  .channels{display:flex;flex-wrap:wrap;gap:4px}
+  .channels a{flex:0 0 auto;background:var(--bg-deep);justify-content:flex-start}
+  .side-note{display:none}
+  .main-nav{display:none}
+  .hero-inner{grid-template-columns:1fr;padding:32px 26px 28px}
+  .hero-visual{display:none}
+  .overview-text{columns:1}
+  .comments{grid-template-columns:1fr}
+  .footer-top{grid-template-columns:1fr 1fr}
+}
+@media (max-width:740px){
+  :root{--sticky-h:96px}
+  .header-inner{padding:10px 14px;gap:12px;flex-wrap:wrap}
+  .header-tools{margin-left:0;width:100%}
+  .search-box{flex:1}
+  .search-box input{width:100%}
+  .btn-ghost{display:none}
+  .container{padding:0 14px}
+  .layout{grid-template-columns:1fr;gap:18px;padding-top:16px}
+  .side-right{position:static;grid-column:1}
+  .card-grid{grid-template-columns:1fr}
+  .cat-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .hero-stats{grid-template-columns:repeat(2,1fr)}
+  .hero-stats div:nth-child(2n){border-right:0}
+  .hero-stats div:nth-child(-n+2){border-bottom:1px solid rgba(246,234,214,.1)}
+  .section{padding:18px 16px 20px}
+  .overview-facts{grid-template-columns:1fr}
+  .update-list li{grid-template-columns:minmax(0,1fr) auto;gap:6px 10px}
+  .up-time{grid-column:1 / -1;padding-top:0}
+  .news-item{grid-template-columns:92px minmax(0,1fr);gap:12px}
+  .news-item img{width:92px;height:66px}
+  .footer-top{grid-template-columns:1fr}
+  .to-top{right:12px;bottom:12px}
+  .compare-table{font-size:12px}
+  .compare-table th,.compare-table td{padding:7px 8px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *{transition:none!important;animation:none!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="sticky-wrap">
+  <div class="announce" role="region" aria-label="站内公告">
+    <div class="announce-inner">
+      <span class="dot" aria-hidden="true"></span>
+      <div class="marq">
+        <strong>本周更新</strong>《老井回声》第 12 集上线 · <strong>新栏目</strong>「案件线索梳理」开放 6 条新解析 · <a href="#updates">查看更新清单</a>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#top" aria-label="村乱根壮 首页">
+        <svg class="brand-mark" viewBox="0 0 48 48" role="img" aria-label="村乱根壮图形标志">
+          <defs>
+            <linearGradient id="bgMark" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#7a4d24"/>
+              <stop offset="1" stop-color="#3a2413"/>
+            </linearGradient>
+          </defs>
+          <rect x="1.5" y="1.5" width="45" height="45" rx="11" fill="url(#bgMark)"/>
+          <path d="M24 39c0-7 0-12 0-17" stroke="#e0a94a" stroke-width="2.4" stroke-linecap="round"/>
+          <path d="M24 25c-5-1-8-4-9-9 5 .4 8 3.4 9 9z" fill="#e8c98d"/>
+          <path d="M24 22c4.6-1 7.4-3.8 8.4-8.4-4.6.4-7.4 3.2-8.4 8.4z" fill="#c9a86a"/>
+          <path d="M24 33c-4.4-.8-7-3.4-8-7.8 4.4.4 7 3 8 7.8z" fill="#a88452"/>
+          <path d="M13 39h22" stroke="#e0a94a" stroke-width="2" stroke-linecap="round" opacity=".75"/>
+        </svg>
+        <span class="brand-text">
+          <span class="brand-name">村乱根壮</span>
+          <span class="brand-sub">Village · Roots · Story</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="主导航">
+        <a href="#overview">品牌概览</a>
+        <a href="#featured">精选剧集</a>
+        <a href="#updates">更新动态</a>
+        <a href="#categories">分类频道</a>
+        <a href="#analysis">深度解析</a>
+        <a href="#guide">追剧指南</a>
+        <a href="#faq">常见问答</a>
+        <a href="#comments">观众评论</a>
+      </nav>
+
+      <div class="header-tools">
+        <div class="search-box">
+          <label for="siteSearch" style="position:absolute;left:-9999px">站内搜索</label>
+          <input id="siteSearch" type="search" placeholder="搜剧集 / 人物 / 线索" autocomplete="off">
+          <button type="button" id="searchBtn">查找</button>
+        </div>
+        <a class="btn-ghost" href="#featured">全部剧集</a>
+      </div>
+    </div>
+    <div class="search-feedback" id="searchFeedback" role="status" aria-live="polite"></div>
+  </header>
+</div>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <div class="container">
+    <section class="hero" aria-label="村乱根壮 首屏">
+      <div class="hero-inner">
+        <div>
+          <span class="hero-eyebrow">乡土悬疑 · 群像叙事</span>
+          <h1>村乱根壮</h1>
+          <p class="hero-desc">
+            一个把镜头扎进北方村落土层的短剧品牌。老宅、水井、祠堂、联姻与旧账，构成了<b>村乱根壮</b>全部故事的根系。
+            这里收录 8 个系列、46 个可追条目，从分集看点、人物关系图到案件线索拆解，按你的追剧节奏逐层展开。
+          </p>
+          <div class="hero-meta">
+            <span class="chip">乡村悬疑</span>
+            <span class="chip">群像剧集</span>
+            <span class="chip">案件线索</span>
+            <span class="chip">人物关系</span>
+            <span class="chip">幕后访谈</span>
+          </div>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#featured">开始追剧</a>
+            <a class="btn btn-outline" href="#analysis">看深度解析</a>
+          </div>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+          <svg viewBox="0 0 340 300" role="img" aria-label="村落与老井的意象插画">
+            <defs>
+              <linearGradient id="skyG" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#8a5a2b" stop-opacity=".55"/>
+                <stop offset="1" stop-color="#2c1b0d" stop-opacity="0"/>
+              </linearGradient>
+              <linearGradient id="fieldG" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#6b4522"/>
+                <stop offset="1" stop-color="#3a2413"/>
+              </linearGradient>
+            </defs>
+            <rect x="0" y="0" width="340" height="300" fill="url(#skyG)"/>
+            <circle cx="262" cy="58" r="26" fill="#f0c26a" opacity=".82"/>
+            <circle cx="262" cy="58" r="40" fill="none" stroke="#f0c26a" stroke-opacity=".28" stroke-width="1.4"/>
+            <path d="M0 208 L58 172 L112 200 L168 162 L226 198 L286 168 L340 196 L340 300 L0 300 Z" fill="url(#fieldG)"/>
+            <path d="M0 236 L70 210 L140 234 L212 206 L280 232 L340 214 L340 300 L0 300 Z" fill="#2c1b0d" opacity=".72"/>
+            <g stroke="#e0a94a" stroke-opacity=".65" stroke-width="1.6" fill="none">
+              <path d="M42 206 L42 176 L70 176 L70 206"/>
+              <path d="M42 176 L56 162 L70 176"/>
+              <path d="M52 206 L52 190 L60 190 L60 206"/>
+            </g>
+            <g stroke="#e8c98d" stroke-opacity=".55" stroke-width="1.6" fill="none">
+              <path d="M254 200 L254 168 L292 168 L292 200"/>
+              <path d="M254 168 L273 150 L292 168"/>
+              <path d="M266 200 L266 182 L280 182 L280 200"/>
+            </g>
+            <ellipse cx="168" cy="252" rx="34" ry="12" fill="#12100c" opacity=".55"/>
+            <ellipse cx="168" cy="251" rx="26" ry="8" fill="none" stroke="#e0a94a" stroke-opacity=".5" stroke-width="1.6"/>
+            <path d="M148 250 L188 250" stroke="#e0a94a" stroke-opacity=".4" stroke-width="1.4"/>
+            <g stroke="#c9a86a" stroke-width="1.4" stroke-opacity=".7">
+              <path d="M100 268 L104 250 M100 268 L96 254"/>
+              <path d="M220 272 L224 254 M220 272 L216 258"/>
+              <path d="M132 280 L135 264 M132 280 L129 268"/>
+            </g>
+          </svg>
+        </div>
+      </div>
+      <div class="hero-stats">
+        <div><span>在更系列</span><strong>8 个</strong></div>
+        <div><span>可追条目</span><strong>46 部</strong></div>
+        <div><span>线索解析</span><strong>128 条</strong></div>
+        <div><span>观众评分</span><strong>8.9</strong></div>
+      </div>
+    </section>
+  </div>
+
+  <div class="container">
+    <div class="layout">
+
+      <!-- 左频道栏 -->
+      <aside class="side-left" aria-label="频道索引">
+        <div class="panel">
+          <div class="panel-head">
+            <h3>频道索引</h3>
+            <span class="more">10 个</span>
+          </div>
+          <nav class="channels" aria-label="频道导航">
+            <a href="#categories" class="active">乡土悬疑 <span class="cnt">14</span></a>
+            <a href="#categories">宗族旧案 <span class="cnt">9</span></a>
+            <a href="#categories">古井奇谈 <span class="cnt">7</span></a>
+            <a href="#categories">联姻谜团 <span class="cnt">6</span></a>
+            <a href="#categories">返乡青年 <span class="cnt">8</span></a>
+            <a href="#categories">村约规矩 <span class="cnt">5</span></a>
+            <a href="#categories">土地纠葛 <span class="cnt">6</span></a>
+            <a href="#categories">民俗怪谈 <span class="cnt">7</span></a>
+            <a href="#categories">幕后创作 <span class="cnt">11</span></a>
+            <a href="#categories">人物关系 <span class="cnt">12</span></a>
+          </nav>
+        </div>
+        <div class="side-note">
+          <strong>今日推荐</strong>
+          首次追看建议从《老井回声》第 1 集入手，先建立村落地图，再看《祠堂账本》的宗族线。
+        </div>
+      </aside>
+
+      <!-- 主内容 -->
+      <div class="main-col">
+
+        <!-- 1 概览 -->
+        <section class="section" id="overview">
+          <div class="section-head">
+            <h2>村乱根壮 品牌概览</h2>
+            <span class="sub">乡土悬疑短剧的内容版图</span>
+          </div>
+          <div class="overview-text">
+            <p>
+              村乱根壮专注乡土悬疑与群像叙事，把故事放在有族谱、有田界、有老规矩的北方村落里。它不靠都市刑侦的强节奏取胜，而是用一口井、一本账、一场婚宴把矛盾慢慢压实，直到某个夜里突然裂开。这种叙事方式决定了它的内容方向：宗族旧案、古井奇谈、联姻谜团、返乡青年、村约规矩、土地纠葛、民俗怪谈，七条主线相互咬合。
+            </p>
+            <p>
+              目前值得关注的具体条目包括《老井回声》《祠堂账本》《麦收之前》《井台夜话》《村口那棵老槐》《三婶的嫁妆》《返乡村医》《土墙上的名字》。其中《老井回声》以十二集篇幅讲清一桩跨越三十年的失踪案，《祠堂账本》则把宗族权力写成一本可被翻查的流水账。
+            </p>
+            <p>
+              与常见悬疑剧不同，这里的悬念常落在“谁还记得”而非“谁干的”。老人记得，年轻人不记得；外出的人记得，留守的人装作不记得。观众追看的过程，实际是在拼一张村落记忆地图。
+            </p>
+            <p>
+              如果你偏好节奏明快，可从《麦收之前》入手；若喜欢慢火细炖的宗族角力，《祠堂账本》更合适。两类条目共享同一套村落世界观，人物会在不同剧集中交叉出现。
+            </p>
+          </div>
+          <div class="overview-facts">
+            <div class="fact"><b>叙事基调</b><span>慢热、写实、以细节堆压悬念</span></div>
+            <div class="fact"><b>常见时长</b><span>单集 18—26 分钟，系列 8—14 集</span></div>
+            <div class="fact"><b>核心场景</b><span>老井、祠堂、麦场、村小学、土路</span></div>
+          </div>
+        </section>
+
+        <!-- 2 精选内容 -->
+        <section class="section" id="featured">
+          <div class="section-head">
+            <h2>精选剧集推荐</h2>
+            <span class="sub">9 个可直接开追的条目</span>
+            <span class="lead-in">按更新热度排序</span>
+          </div>
+          <div class="card-grid">
+
+            <article class="card searchable" data-keywords="老井回声 乡土悬疑 古井奇谈 失踪案">
+              <div class="card-cover">
+                <img src="https://picsum.photos/seed/cunluan-laijing01/400/300" width="400" height="300" loading="lazy" alt="老井回声剧集封面：村口石井与夜色">
+                <span class="card-tag">乡土悬疑</span>
+                <span class="card-ep">全 12 集</span>
+              </div>
+              <div class="card-body">
+                <h3>老井回声</h3>
+                <div class="card-tags"><span class="mini-tag">古井奇谈</span><span class="mini-tag">失踪案</span><span class="mini-tag">三十年旧账</span></div>
+                <p>村东石井每年汛期都会传出敲击声，返乡的水利员顺着声音查到一份被涂改的户口册。适合喜欢一层层拆解线索的观众。</p>
+                <div class="card-foot"><span class="heat">热度 96</span><span>评分 9.2</span></div>
+              </div>
+            </article>
+
+            <article class="card searchable" data-keywords="祠堂账本 宗族旧案 族产 权力">
+              <div class="card-cover">
+                <img src="https://picsum.photos/seed/cunluan-citang02/400/300" width="400" height="300" loading="lazy" alt="祠堂账本剧集封面：祠堂梁柱与旧账簿">
+                <span class="card-tag">宗族旧案</span>
+                <span class="card-ep">全 10 集</span>
+              </div>
+              <div class="card-body">
+                <h3>祠堂账本</h3>
+                <div class="card-tags"><span class="mini-tag">族产纠纷</span><span class="mini-tag">村约规矩</span><span class="mini-tag">权力更替</span></div>
+                <p>一本记录四十年族产收支的账本被翻出，谁签字、谁按手印、谁的名字被划掉，成为村中权力重新洗牌的起点。</p>
+                <div class="card-foot"><span class="heat">热度 91</span><span>评分 8.9</span></div>
+              </div>
+            </article>
+
+            <article class="card searchable" data-keywords="麦收之前 返乡青年 土地纠葛 收麦">
+              <div class="card-cover">
+                <img src="https://picsum.photos/seed/cunluan-maishou03/400/300" width="400" height="300" loading="lazy" alt="麦收之前剧集封面：金黄麦田与远处土房">
+                <span class="card-tag">返乡青年</span>
+                <span class="card-ep">全 8 集</span>
+              </div>
+              <div class="card-body">
+                <h3>麦收之前</h3>
+                <div class="card-tags"><span class="mini-tag">土地纠葛</span><span class="mini-tag">抢收</span><span class="mini-tag">代际冲突</span></div>
+                <p>麦子还有七天熟，承包地的界线却被人夜里挪了半米。节奏最快的一部，适合第一次接触乡土悬疑的观众。</p>
+                <div class="card-foot"><span class="heat">热度 88</span><span>评分 8.7</span></div>
+              </div>
+            </article>
+
+            <article class="card searchable" data-keywords="井台夜话 民俗怪谈 口述 老人">
+              <div class="card-cover">
+                <img src="https://picsum.photos/seed/cunluan-jingtai04/400/300" width="400" height="300" loading="lazy" alt="井台夜话剧集封面：夜晚井台与围坐老人">
+                <span class="card-tag">民俗怪谈</span>
+                <span class="card-ep">全 9 集</span>
+              </div>
+              <div class="card-body">
+                <h3>井台夜话</h3>
+                <div class="card-tags"><span class="mini-tag">口述史</span><span class="mini-tag">村落记忆</span><span class="mini-tag">单元叙事</span></div>
+                <p>九个老人各讲一段井台边的旧事，每段独立成集，却在最后一集被一只搪瓷缸串成完整因果链。</p>
+                <div class="card-foot"><span class="heat">热度 84</span><span>评分 8.8</span></div>
+              </div>
+            </article>
+
+            <article class="card searchable" data-keywords="三婶的嫁妆 联姻谜团 婚宴 旧物">
+              <div class="card-cover">
+                <img src="https://picsum.photos/seed/cunluan-jiazhuang05/400/300" width="400" height="300" loading="lazy" alt="三婶的嫁妆剧集封面：木箱与红布嫁妆">
+                <span class="card-tag">联姻谜团</span>
+                <span class="card-ep">全 7 集</span>
+              </div>
+              <div class="card-body">
+                <h3>三婶的嫁妆</h3>
+                <div class="card-tags"><span class="mini-tag">婚宴</span><span class="mini-tag">旧物线索</span><span class="mini-tag">女性视角</span></div>
+                <p>一口陪嫁木箱在三场婚宴上被反复转手，箱底夹层的名单把两个家族三十年的恩怨摆到桌面。</p>
+                <div class="card-foot"><span class="heat">热度 82</span><span>评分 8.6</span></div>
+              </div>
+            </article>
+
+            <article class="card searchable" data-keywords="返乡村医 返乡青年 卫生室 病历">
+              <div class="card-cover">
+                <img src="https://picsum.photos/seed/cunluan-cunyi06/400/300" width="400" height="300" loading="lazy" alt="返乡村医剧集封面：村卫生室窗前的白大褂">
+                <span class="card-tag">返乡青年</span>
+                <span class="card-ep">全 11 集</span>
+              </div>
+              <div class="card-body">
+                <h3>返乡村医</h3>
+                <div class="card-tags"><span class="mini-tag">村卫生室</span><span class="mini-tag">旧病历</span><span class="mini-tag">医疗线索</span></div>
+                <p>年轻村医接手卫生室，发现药柜最底层压着一批从未登记的处方，病人名字与村中失踪名单高度重合。</p>
+                <div class="card-foot"><span class="heat">热度 80</span><span>评分 8.5</span></div>
+              </div>
+            </article>
+
+            <article class="card searchable" data-keywords="村口那棵老槐 民俗怪谈 村界 传说">
+              <div class="card-cover">
+                <img src="https://picsum.photos/seed/cunluan-laohuai07/400/300" width="400" height="300" loading="lazy" alt="村口那棵老槐剧集封面：村口老槐树与土路">
+                <span class="card-tag">民俗怪谈</span>
+                <span class="card-ep">全 6 集</span>
+              </div>
+              <div class="card-body">
+                <h3>村口那棵老槐</h3>
+                <div class="card-tags"><span class="mini-tag">村界</span><span class="mini-tag">传说</span><span class="mini-tag">短篇集</span></div>
+                <p>六集短篇，每集围绕老槐树下发生的一件小事，讲村界如何被人为划出，又如何被一场大雨抹平。</p>
+                <div class="card-foot"><span class="heat">热度 77</span><span>评分 8.4</span></div>
+              </div>
+            </article>
+
+            <article class="card searchable" data-keywords="土墙上的名字 宗族旧案 识字班 名单">
+              <div class="card-cover">
+                <img src="https://picsum.photos/seed/cunluan-tuqiang08/400/300" width="400" height="300" loading="lazy" alt="土墙上的名字剧集封面：斑驳土墙与粉笔字">
+                <span class="card-tag">宗族旧案</span>
+                <span class="card-ep">全 9 集</span>
+              </div>
+              <div class="card-body">
+                <h3>土墙上的名字</h3>
+                <div class="card-tags"><span class="mini-tag">识字班</span><span class="mini-tag">名单</span><span class="mini-tag">记忆偏差</span></div>
+                <p>拆旧屋时土墙上露出一排粉笔名字，村里人对这排名字的记忆各不相同，剧集用三种视角讲同一晚。</p>
+                <div class="card-foot"><span class="heat">热度 75</span><span>评分 8.6</span></div>
+              </div>
+            </article>
+
+            <article class="card searchable" data-keywords="河滩上的合同 土地纠葛 承包 签名">
+              <div class="card-cover">
+                <img src="https://picsum.photos/seed/cunluan-hetan09/400/300" width="400" height="300" loading="lazy" alt="河滩上的合同剧集封面：河滩与文件袋">
+                <span class="card-tag">土地纠葛</span>
+                <span class="card-ep">全 8 集</span>
+              </div>
+              <div class="card-body">
+                <h3>河滩上的合同</h3>
+                <div class="card-tags"><span class="mini-tag">承包地</span><span class="mini-tag">签名真伪</span><span class="mini-tag">利益链</span></div>
+                <p>一份被水泡过的承包合同，签名处只剩半个指印。剧集围绕“这半个指印算不算数”展开八集拉锯。</p>
+                <div class="card-foot"><span class="heat">热度 72</span><span>评分 8.3</span></div>
+              </div>
+            </article>
+
+          </div>
+        </section>
+
+        <!-- 3 最新更新 -->
+        <section class="section" id="updates">
+          <div class="section-head">
+            <h2>最新更新与热播动态</h2>
+            <span class="sub">10 条近期变化</span>
+            <span class="lead-in">更新至 2026-11-29</span>
+          </div>
+          <ul class="update-list">
+            <li>
+              <span class="up-time">11-29 20:00</span>
+              <div><a class="up-title" href="#featured">《老井回声》第 12 集上线</a><div class="up-desc">大结局揭晓井底铁盒的来源，户口册涂改处与第 3 集伏笔对应。</div></div>
+              <span class="up-badge new">新上线</span>
+            </li>
+            <li>
+              <span class="up-time">11-28 18:30</span>
+              <div><a class="up-title" href="#analysis">《祠堂账本》案件线索梳理开放第 6 条</a><div class="up-desc">新增“按手印顺序”解析，标注账本第 17 页三处涂改的时间差。</div></div>
+              <span class="up-badge">解析更新</span>
+            </li>
+            <li>
+              <span class="up-time">11-27 21:00</span>
+              <div><a class="up-title" href="#featured">《麦收之前》加更一集</a><div class="up-desc">原定 8 集调整为 9 集，新增第 6 集“地界桩”，补足承包地冲突起因。</div></div>
+              <span class="up-badge hot">加更</span>
+            </li>
+            <li>
+              <span class="up-time">11-26 12:00</span>
+              <div><a class="up-title" href="#comments">观众讨论焦点转向《三婶的嫁妆》木箱夹层</a><div class="up-desc">评论区围绕名单上被涂掉的两个名字展开比对，出现三种不同解读。</div></div>
+              <span class="up-badge">社区热议</span>
+            </li>
+            <li>
+              <span class="up-time">11-25 19:40</span>
+              <div><a class="up-title" href="#featured">《返乡村医》第 9 集上线</a><div class="up-desc">旧处方上的日期与村小学建校年份重叠，卫生室线开始与教育线交汇。</div></div>
+              <span class="up-badge new">新上线</span>
+            </li>
+            <li>
+              <span class="up-time">11-24 10:20</span>
+              <div><a class="up-title" href="#timeline">《井台夜话》补拍段落发布</a><div class="up-desc">第 5 集老人讲述段落增加 3 分钟，补上搪瓷缸第一次出现的位置。</div></div>
+              <span class="up-badge">内容补全</span>
+            </li>
+            <li>
+              <span class="up-time">11-23 16:00</span>
+              <div><a class="up-title" href="#categories">新增频道“村约规矩”</a><div class="up-desc">收录 5 部涉及村规、族约、红白事流程的条目，含两部新上线短篇。</div></div>
+              <span class="up-badge">频道上新</span>
+            </li>
+            <li>
+              <span class="up-time">11-22 20:10</span>
+              <div><a class="up-title" href="#featured">《村口那棵老槐》全 6 集完结</a><div class="up-desc">短篇集收官，最后一集用一场雨把前五集划出的村界全部冲掉。</div></div>
+              <span class="up-badge">完结</span>
+            </li>
+            <li>
+              <span class="up-time">11-21 15:00</span>
+              <div><a class="up-title" href="#analysis">幕后访谈：编剧谈《土墙上的名字》三视角结构</a><div class="up-desc">解释为何同一晚要用三种记忆版本呈现，以及粉笔字为何必须模糊。</div></div>
+              <span class="up-badge">幕后</span>
+            </li>
+            <li>
+              <span class="up-time">11-20 09:30</span>
+              <div><a class="up-title" href="#featured">《河滩上的合同》第 1—4 集限时开放</a><div class="up-desc">前四集开放完整观看，方便新观众先判断是否适合自己。</div></div>
+              <span class="up-badge hot">限时</span>
+            </li>
+          </ul>
+        </section>
+
+        <!-- 4 分类入口 -->
+        <section class="section" id="categories">
+          <div class="section-head">
+            <h2>分类入口</h2>
+            <span class="sub">按垂类筛选剧集</span>
+          </div>
+          <div class="filter-bar">
+            <span>当前筛选：</span>
+            <button type="button" class="pill active" data-filter="all">全部</button>
+            <button type="button" class="pill" data-filter="乡土悬疑">乡土悬疑</button>
+            <button type="button" class="pill" data-filter="宗族旧案">宗族旧案</button>
+            <button type="button" class="pill" data-filter="民俗怪谈">民俗怪谈</button>
+            <button type="button" class="pill" data-filter="返乡青年">返乡青年</button>
+          </div>
+          <div class="cat-grid">
+            <button type="button" class="cat-item active" data-filter="乡土悬疑"><b>乡土悬疑</b><span>村落背景下的失踪、旧案与记忆偏差，14 部</span></button>
+            <button type="button" class="cat-item" data-filter="宗族旧案"><b>宗族旧案</b><span>族产、账本、祠堂议事与权力更替，9 部</span></button>
+            <button type="button" class="cat-item" data-filter="乡土悬疑"><b>古井奇谈</b><span>以井、泉、水渠为线索核心的条目，7 部</span></button>
+            <button type="button" class="cat-item" data-filter="宗族旧案"><b>联姻谜团</b><span>婚宴、嫁妆、换亲与家族结盟，6 部</span></button>
+            <button type="button" class="cat-item" data-filter="返乡青年"><b>返乡青年</b><span>回村者的视角与代际冲突，8 部</span></button>
+            <button type="button" class="cat-item" data-filter="宗族旧案"><b>村约规矩</b><span>村规、红白事流程与不成文约定，5 部</span></button>
+            <button type="button" class="cat-item" data-filter="返乡青年"><b>土地纠葛</b><span>承包地、地界桩与签名真伪，6 部</span></button>
+            <button type="button" class="cat-item" data-filter="民俗怪谈"><b>民俗怪谈</b><span>口述旧事、村界传说与仪式细节，7 部</span></button>
+          </div>
+          <div class="filter-empty" id="filterEmpty">当前分类下暂无可展示的条目，试试切换到“全部”或选择其他分类。</div>
+        </section>
+
+        <!-- 5 深度解析 -->
+        <section class="section" id="analysis">
+          <div class="section-head">
+            <h2>深度解析</h2>
+            <span class="sub">乡土悬疑的叙事差异与判断维度</span>
+          </div>
+          <div class="article-body">
+            <h3>慢热叙事的三个支点</h3>
+            <p>
+              村乱根壮的多数条目并不急于给出案件全貌，而是先铺三样东西：<strong>空间记忆</strong>（井在哪、祠堂朝哪、谁家挨着谁家）、<strong>人物称谓</strong>（三婶、二大爷、老会计，称谓本身就带关系信息）、<strong>时间锚点</strong>（麦收、汛期、过年、开学）。这三样立住之后，悬念才有落点。观众如果跳过铺垫直接看结局，往往会觉得答案不够狠，原因就在这里。
+            </p>
+            <h3>《老井回声》与《祠堂账本》的类型差异</h3>
+            <p>
+              两部都是高口碑系列，但叙事引擎完全不同。《老井回声》是<strong>线索驱动</strong>：一条声音、一本户口册、一只铁盒，靠物件推进；《祠堂账本》是<strong>关系驱动</strong>：靠谁和谁站在一起、谁在议事时没说话来推动。前者适合喜欢推理拆解的观众，后者更适合对群像和权力结构感兴趣的观众。
+            </p>
+            <table class="compare-table">
+              <thead>
+                <tr><th>维度</th><th>老井回声</th><th>祠堂账本</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>推进方式</td><td>物件与线索串联</td><td>人物立场变化</td></tr>
+                <tr><td>悬念落点</td><td>“当年发生了什么”</td><td>“谁受益、谁沉默”</td></tr>
+                <tr><td>观看门槛</td><td>中，需记住细节</td><td>较高，需理清称谓</td></tr>
+                <tr><td>适合人群</td><td>推理向观众</td><td>群像向观众</td></tr>
+              </tbody>
+            </table>
+            <h3>判断一个条目值不值得投入时间的四个维度</h3>
+            <ul>
+              <li><strong>线索是否可回溯</strong>：好的乡土悬疑会在后段复用前段的物件或台词，而不是凭空给新信息。</li>
+              <li><strong>人物动机是否落地</strong>：动机是否与土地、族产、婚姻这些现实利益挂钩，而非单纯“坏人作恶”。</li>
+              <li><strong>村落是否可信</strong>：称谓、红白事流程、收麦节奏是否经得起推敲，这决定代入感。</li>
+              <li><strong>结尾是否收束</strong>：系列结尾是否回应了开篇提出的具体问题，而不是用模糊抒情收场。</li>
+            </ul>
+            <div class="pull-quote">
+              “在村子里，最难查的从来不是谁动了手，而是谁还记得那天晚上谁不在场。”——《土墙上的名字》编剧访谈
+            </div>
+            <h3>单元短篇与长线系列的取舍</h3>
+            <p>
+              《井台夜话》《村口那棵老槐》属于单元短篇，单集独立、门槛低，适合碎片时间；《老井回声》《返乡村医》属于长线系列，人物会跨集成长，适合连续追看。若你只有零散时间，先从短篇集建立对村落世界观的熟悉度，再进入长线系列，理解成本会明显降低。
+            </p>
+          </div>
+        </section>
+
+        <!-- 6 体验指南 -->
+        <section class="section" id="guide">
+          <div class="section-head">
+            <h2>追剧体验指南</h2>
+            <span class="sub">从哪部开始、怎么比较</span>
+          </div>
+          <div class="steps">
+            <div class="step">
+              <div>
+                <h4>先看一部单元短篇建立地图</h4>
+                <p>推荐《村口那棵老槐》，六集、每集独立，先把井、祠堂、麦场、村小学几个核心场景认全，后面看长线系列时不会迷路。</p>
+              </div>
+            </div>
+            <div class="step">
+              <div>
+                <h4>再按偏好选长线：推理向 or 群像向</h4>
+                <p>喜欢拆线索看《老井回声》；喜欢看人如何站队、如何沉默看《祠堂账本》。两者共享世界观，顺序可以互换。</p>
+              </div>
+            </div>
+            <div class="step">
+              <div>
+                <h4>用人物关系图辅助理解称谓</h4>
+                <p>村落叙事里“三婶”“二大爷”常跨剧集出现，先看人物关系梳理，能省去大量“这人是谁”的回溯成本。</p>
+              </div>
+            </div>
+            <div class="step">
+              <div>
+                <h4>判断节奏是否适合自己</h4>
+                <p>看前两集是否已给出至少一个可验证的具体线索。若两集后仍只有氛围没有信息，说明该条目偏慢，可暂时搁置。</p>
+              </div>
+            </div>
+            <div class="step">
+              <div>
+                <h4>比较同类条目时看三件事</h4>
+                <p>线索复用率、动机现实度、结尾收束度。三项都稳的条目，通常评分也在 8.5 以上，可直接投入连续追看。</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 7 FAQ -->
+        <section class="section" id="faq">
+          <div class="section-head">
+            <h2>常见问答</h2>
+            <span class="sub">6 个高频搜索问题</span>
+          </div>
+          <div class="faq-list">
+            <details class="faq">
+              <summary>乡土悬疑短剧一般多久更新一次？</summary>
+              <div class="faq-answer">
+                <p>以村乱根壮在更系列为例，长线系列多为每周更新 2 集，单元短篇常一次性放出全季。《老井回声》采用周更两集，《村口那棵老槐》则是全 6 集一次上线。</p>
+              </div>
+            </details>
+            <details class="faq">
+              <summary>《老井回声》和《祠堂账本》有什么区别？</summary>
+              <div class="faq-answer">
+                <p>前者靠物件和线索推进，核心问题是“当年发生了什么”；后者靠人物立场变化推进，核心问题是“谁受益、谁沉默”。推理向观众优先看前者，群像向观众优先看后者。</p>
+              </div>
+            </details>
+            <details class="faq">
+              <summary>第一次接触村乱根壮，从哪个条目开始看比较好？</summary>
+              <div class="faq-answer">
+                <p>建议从《村口那棵老槐》或《麦收之前》入手。前者六集短篇门槛最低，后者节奏最快、八集内讲完一个完整冲突，适合先判断是否喜欢这类叙事。</p>
+              </div>
+            </details>
+            <details class="faq">
+              <summary>这类剧集的评判标准通常是什么？</summary>
+              <div class="faq-answer">
+                <p>常用四个维度：线索是否可回溯、人物动机是否与现实利益挂钩、村落细节是否可信、结尾是否回应开篇提出的具体问题。四项俱佳的条目，评分通常稳定在 8.5 以上。</p>
+              </div>
+            </details>
+            <details class="faq">
+              <summary>单元短篇和长线系列，观看顺序会互相影响吗？</summary>
+              <div class="faq-answer">
+                <p>不会。单元短篇各自独立，长线系列有自身完整故事线。但人物会跨剧集出现，先看短篇集能更快熟悉称谓与场景，降低长线系列的进入成本。</p>
+              </div>
+            </details>
+            <details class="faq">
+              <summary>《土墙上的名字》为什么同一晚要讲三遍？</summary>
+              <div class="faq-answer">
+                <p>该剧核心是记忆偏差，三种视角分别来自当年在场的学生、路过的会计和事后听说的老人。三版细节冲突处，正是剧集希望观众自行判断的地方，也是评论区讨论最集中的段落。</p>
+              </div>
+            </details>
+          </div>
+        </section>
+
+        <!-- 8 用户评论 -->
+        <section class="section" id="comments">
+          <div class="section-head">
+            <h2>观众评论</h2>
+            <span class="sub">14 条来自追剧社区的讨论</span>
+          </div>
+          <div class="comments">
+            <div class="comment"><div class="comment-head"><span class="avatar" style="background:#7a4d24">林</span><span class="comment-name">林间旧渠</span><span class="comment-ep">老井回声</span></div><p>第 12 集把第 3 集那只铁盒重新拿出来的时候，我回头翻了一遍，前面确实埋了三次。这种回收很舒服。</p></div>
+            <div class="comment"><div class="comment-head"><span class="avatar" style="background:#3f5c3a">麦</span><span class="comment-name">麦场西头</span><span class="comment-ep">麦收之前</span></div><p>节奏最快的一部，八集里没有废戏。地界桩那场戏拍得克制，但压迫感很足。</p></div>
+            <div class="comment"><div class="comment-head"><span class="avatar" style="background:#a8341f">井</span><span class="comment-name">井台边上</span><span class="comment-ep">井台夜话</span></div><p>单元结构很适合睡前看，一集一个故事。不过第五集补拍的段落有点拖，剪短一点会更好。</p></div>
+            <div class="comment"><div class="comment-head"><span class="avatar" style="background:#b98a2f">祠</span><span class="comment-name">祠堂扫地人</span><span class="comment-ep">祠堂账本</span></div><p>账本第 17 页那三处涂改，我暂停看了很久。按手印顺序这个解析做得很细，之前完全没注意。</p></div>
+            <div class="comment"><div class="comment-head"><span class="avatar" style="background:#5d3b1f">三</span><span class="comment-name">三婶家的猫</span><span class="comment-ep">三婶的嫁妆</span></div><p>木箱夹层名单上被涂掉的两个名字，评论区有三种解读，我更倾向于第二种，因为第三集有个镜头给了暗示。</p></div>
+            <div class="comment"><div class="comment-head"><span class="avatar" style="background:#3a5a8c">村</span><span class="comment-name">村口小卖部</span><span class="comment-ep">返乡村医</span></div><p>医疗线和教育线交汇那段处理得不错，旧处方日期和建校年份对上的时候有点起鸡皮疙瘩。</p></div>
+            <div class="comment"><div class="comment-head"><span class="avatar" style="background:#8a5a2b">土</span><span class="comment-name">土墙根下</span><span class="comment-ep">土墙上的名字</span></div><p>三种视角讲同一晚，这个结构挺大胆。第二版和第三版冲突的地方，我觉得导演是故意留白的。</p></div>
+            <div class="comment"><div class="comment-head"><span class="avatar" style="background:#7c7468">河</span><span class="comment-name">河滩拾荒</span><span class="comment-ep">河滩上的合同</span></div><p>半个指印算不算数，这个问题拉了八集，稍微有点长。但演员的对手戏撑住了，整体还是能看下去。</p></div>
+            <div class="comment"><div class="comment-head"><span class="avatar" style="background:#a8341f">老</span><span class="comment-name">老槐树下</span><span class="comment-ep">村口那棵老槐</span></div><p>短篇集收官那场雨拍得真好，前五集划的村界全被冲掉，一句台词都没有，但意思到了。</p></div>
+            <div class="comment"><div class="comment-head"><span class="avatar" style="background:#3f5c3a">返</span><span class="comment-name">返乡第七天</span><span class="comment-ep">返乡村医</span></div><p>作为从村里出来的人，称谓和红白事流程基本没出戏，这点比很多同类剧强。</p></div>
+            <div class="comment"><div class="comment-head"><span class="avatar" style="background:#b98a2f">账</span><span class="comment-name">账本翻页</span><span class="comment-ep">祠堂账本</span></div><p>群像戏信息量大，第一次看容易记混。建议先看人物关系梳理，再进正片，会轻松很多。</p></div>
+            <div class="comment"><div class="comment-head"><span class="avatar" style="background:#5d3b1f">夜</span><span class="comment-name">夜半听井</span><span class="comment-ep">老井回声</span></div><p>整体很好，就是中间两集回忆段落稍多，主线推进慢了一点。大结局补回来了。</p></div>
+            <div class="comment"><div class="comment-head"><span class="avatar" style="background:#3a5a8c">小</span><span class="comment-name">小学操场</span><span class="comment-ep">土墙上的名字</span></div><p>粉笔字为什么必须模糊，编剧访谈里解释得挺清楚，看完再回看第一集，细节密度确实高。</p></div>
+            <div class="comment"><div class="comment-head"><span class="avatar" style="background:#8a5a2b">晒</span><span class="comment-name">晒场看戏</span><span class="comment-ep">麦收之前</span></div><p>代际冲突写得真实，不靠大喊大叫，靠一顿饭桌上的沉默。这种处理方式我个人很喜欢。</p></div>
+          </div>
+        </section>
+
+        <!-- 9 相关资讯 -->
+        <section class="section" id="news">
+          <div class="section-head">
+            <h2>相关资讯</h2>
+            <span class="sub">6 条领域动态</span>
+          </div>
+          <div class="news-list">
+            <article class="news-item searchable" data-keywords="老井回声 完结 井底铁盒">
+              <img src="https://picsum.photos/seed/cunluan-news01/600/400" width="600" height="400" loading="lazy" alt="老井回声完结专题配图：石井与铁盒">
+              <div class="news-body">
+                <span class="news-date">2026-11-29</span>
+                <h4>《老井回声》完结，井底铁盒来源成讨论焦点</h4>
+                <p>大结局上线后，观众围绕铁盒最初由谁放入井中展开比对，户口册涂改页的时间线成为主要依据。</p>
+              </div>
+            </article>
+            <article class="news-item searchable" data-keywords="村约规矩 频道 红白事">
+              <img src="https://picsum.photos/seed/cunluan-news02/600/400" width="600" height="400" loading="lazy" alt="村约规矩频道上线配图：村规木牌">
+              <div class="news-body">
+                <span class="news-date">2026-11-23</span>
+                <h4>“村约规矩”频道上线，收录 5 部村规题材条目</h4>
+                <p>新频道聚焦红白事流程、族约议事与不成文约定，含两部新上线的短篇作品。</p>
+              </div>
+            </article>
+            <article class="news-item searchable" data-keywords="土墙上的名字 编剧访谈 记忆偏差">
+              <img src="https://picsum.photos/seed/cunluan-news03/600/400" width="600" height="400" loading="lazy" alt="编剧访谈配图：剧本与粉笔">
+              <div class="news-body">
+                <span class="news-date">2026-11-21</span>
+                <h4>《土墙上的名字》编剧访谈：三视角结构为何必须保留冲突</h4>
+                <p>编剧解释三版记忆的差异不是漏洞，而是剧集希望观众自行判断的部分，并谈到粉笔字模糊处理的用意。</p>
+              </div>
+            </article>
+            <article class="news-item searchable" data-keywords="麦收之前 加更 地界桩">
+              <img src="https://picsum.photos/seed/cunluan-news04/600/400" width="600" height="400" loading="lazy" alt="麦收之前加更配图：麦田与地界桩">
+              <div class="news-body">
+                <span class="news-date">2026-11-27</span>
+                <h4>《麦收之前》加更一集，补足承包地冲突起因</h4>
+                <p>新增第 6 集“地界桩”，把此前靠台词交代的界线纠纷改为直接呈现，系列总集数调整为 9 集。</p>
+              </div>
+            </article>
+            <article class="news-item searchable" data-keywords="返乡题材 趋势 村医 青年">
+              <img src="https://picsum.photos/seed/cunluan-news05/600/400" width="600" height="400" loading="lazy" alt="返乡题材趋势配图：返乡青年与土路">
+              <div class="news-body">
+                <span class="news-date">2026-11-18</span>
+                <h4>返乡题材条目增多，村医、教师、水利员成常见主角</h4>
+                <p>近三个月上线的乡土悬疑条目中，返乡者视角占比明显提升，职业设定也更偏向能接触档案与记录的岗位。</p>
+              </div>
+            </article>
+            <article class="news-item searchable" data-keywords="井台夜话 补拍 搪瓷缸">
+              <img src="https://picsum.photos/seed/cunluan-news06/600/400" width="600" height="400" loading="lazy" alt="井台夜话补拍配图：搪瓷缸与井台">
+              <div class="news-body">
+                <span class="news-date">2026-11-24</span>
+                <h4>《井台夜话》补拍段落发布，搪瓷缸线索提前埋入</h4>
+                <p>第 5 集增加三分钟讲述内容，让串联全季的搪瓷缸更早出现，减少观众对结尾串联的突兀感。</p>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- 10 相关推荐 -->
+        <section class="section" id="related">
+          <div class="section-head">
+            <h2>相关推荐</h2>
+            <span class="sub">延伸方向与具体条目</span>
+          </div>
+          <div class="tag-cloud">
+            <a href="#featured">古井与水源线索</a>
+            <a href="#featured">族产账本类叙事</a>
+            <a href="#featured">红白事流程细节</a>
+            <a href="#featured">返乡者职业设定</a>
+            <a href="#featured">记忆偏差题材</a>
+            <a href="#featured">土地承包纠纷</a>
+            <a href="#featured">单元短篇集</a>
+            <a href="#featured">幕后创作访谈</a>
+          </div>
+        </section>
+
+        <!-- 11 补充板块：榜单 + 时间线 -->
+        <section class="section" id="timeline">
+          <div class="section-head">
+            <h2>口碑榜单与上线时间线</h2>
+            <span class="sub">按评分与上线顺序双视角</span>
+          </div>
+          <div style="display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:26px" class="dual-panel">
+            <div>
+              <h3 style="font-size:15px;color:var(--brand);margin-bottom:10px;letter-spacing:.06em">系列评分榜</h3>
+              <ol class="rank-list">
+                <li><div><div class="rank-title">老井回声</div><div class="rank-sub">乡土悬疑 · 全 12 集</div></div><span class="rank-score">9.2</span></li>
+                <li><div><div class="rank-title">祠堂账本</div><div class="rank-sub">宗族旧案 · 全 10 集</div></div><span class="rank-score">8.9</span></li>
+                <li><div><div class="rank-title">井台夜话</div><div class="rank-sub">民俗怪谈 · 全 9 集</div></div><span class="rank-score">8.8</span></li>
+                <li><div><div class="rank-title">麦收之前</div><div class="rank-sub">返乡青年 · 全 9 集</div></div><span class="rank-score">8.7</span></li>
+                <li><div><div class="rank-title">土墙上的名字</div><div class="rank-sub">宗族旧案 · 全 9 集</div></div><span class="rank-score">8.6</span></li>
+                <li><div><div class="rank-title">三婶的嫁妆</div><div class="rank-sub">联姻谜团 · 全 7 集</div></div><span class="rank-score">8.6</span></li>
+              </ol>
+            </div>
+            <div>
+              <h3 style="font-size:15px;color:var(--brand);margin-bottom:10px;letter-spacing:.06em">近期上线时间线</h3>
+              <ul class="timeline">
+                <li><time>2026-11-29</time><h4>《老井回声》完结</h4><p>第 12 集上线，系列收束。</p></li>
+                <li><time>2026-11-27</time><h4>《麦收之前》加更</h4><p>新增第 6 集，总集数调整为 9 集。</p></li>
+                <li><time>2026-11-23</time><h4>“村约规矩”频道上线</h4><p>收录 5 部村规题材条目。</p></li>
+                <li><time>2026-11-22</time><h4>《村口那棵老槐》完结</h4><p>六集短篇集收官。</p></li>
+                <li><time>2026-11-20</time><h4>《河滩上的合同》限时开放</h4><p>前四集完整开放观看。</p></li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+      </div>
+
+      <!-- 右侧辅助栏 -->
+      <aside class="side-right" aria-label="辅助信息">
+        <div class="side-block">
+          <div class="panel-head"><h3>本周热榜</h3><span class="more">TOP 6</span></div>
+          <ol class="side-list">
+            <li><a href="#featured"><span class="side-num">1</span><span>老井回声<span class="meta">第 12 集 · 完结</span></span></a></li>
+            <li><a href="#featured"><span class="side-num">2</span><span>祠堂账本<span class="meta">案件线索梳理更新</span></span></a></li>
+            <li><a href="#featured"><span class="side-num">3</span><span>麦收之前<span class="meta">加更至 9 集</span></span></a></li>
+            <li><a href="#featured"><span class="side-num">4</span><span>返乡村医<span class="meta">第 9 集上线</span></span></a></li>
+            <li><a href="#featured"><span class="side-num">5</span><span>三婶的嫁妆<span class="meta">夹层名单讨论中</span></span></a></li>
+            <li><a href="#featured"><span class="side-num">6</span><span>土墙上的名字<span class="meta">编剧访谈发布</span></span></a></li>
+          </ol>
+        </div>
+        <div class="side-block">
+          <div class="panel-head"><h3>热门搜索词</h3></div>
+          <div class="hot-words">
+            <a href="#search">老井回声结局</a>
+            <a href="#search">祠堂账本涂改页</a>
+            <a href="#search">村医旧处方</a>
+            <a href="#search">嫁妆夹层名单</a>
+            <a href="#search">地界桩</a>
+            <a href="#search">搪瓷缸线索</a>
+            <a href="#search">粉笔名字</a>
+            <a href="#search">半个指印</a>
+          </div>
+        </div>
+        <div class="side-block side-cta">
+          <h4>人物关系梳理</h4>
+          <p>三婶、二大爷、老会计在三部系列中交叉出现，先理清称谓再进正片。</p>
+          <a class="btn" href="#analysis">查看梳理</a>
+        </div>
+        <div class="side-block">
+          <div class="panel-head"><h3>更新提示</h3></div>
+          <div style="padding:12px 14px 14px;font-size:12.5px;color:var(--ink-mute);line-height:1.75">
+            长线系列多为周更两集，单元短篇常一次性放出全季。当前在更系列 3 个，近期完结 2 个。
+          </div>
+        </div>
+      </aside>
+
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer" id="footer">
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="brand-name">村乱根壮</div>
+        <div class="brand-sub">Village · Roots · Story</div>
+        <p>专注乡土悬疑与群像叙事的短剧品牌，用老井、祠堂、麦场与旧账，讲述北方村落里那些被时间压住的故事。</p>
+      </div>
+      <div class="footer-col">
+        <h4>剧集</h4>
+        <a href="#featured">老井回声</a>
+        <a href="#featured">祠堂账本</a>
+        <a href="#featured">麦收之前</a>
+        <a href="#featured">井台夜话</a>
+        <a href="#featured">返乡村医</a>
+      </div>
+      <div class="footer-col">
+        <h4>栏目</h4>
+        <a href="#analysis">深度解析</a>
+        <a href="#guide">追剧指南</a>
+        <a href="#faq">常见问答</a>
+        <a href="#comments">观众评论</a>
+        <a href="#news">相关资讯</a>
+      </div>
+      <div class="footer-col">
+        <h4>频道</h4>
+        <a href="#categories">乡土悬疑</a>
+        <a href="#categories">宗族旧案</a>
+        <a href="#categories">民俗怪谈</a>
+        <a href="#categories">村约规矩</a>
+        <a href="#categories">土地纠葛</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="note">页面内剧集名称、评分、热度与更新时间为示例内容，用于展示品牌栏目结构；具体条目信息以实际发布为准。</div>
+      <div>© 2026 村乱根壮 · 内容展示页</div>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="返回页面顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 返回顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 600){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 站内搜索：对可搜索条目做本地过滤 */
+  var searchInput = document.getElementById('siteSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  var feedback = document.getElementById('searchFeedback');
+  var searchables = Array.prototype.slice.call(document.querySelectorAll('.searchable'));
+
+  function runSearch(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    if(!q){
+      searchables.forEach(function(el){ el.style.display = ''; });
+      feedback.classList.remove('show');
+      feedback.textContent = '';
+      return;
+    }
+    var hits = 0;
+    searchables.forEach(function(el){
+      var text = (el.textContent || '') + ' ' + (el.getAttribute('data-keywords') || '');
+      var match = text.toLowerCase().indexOf(q) !== -1;
+      el.style.display = match ? '' : 'none';
+      if(match){ hits++; }
+    });
+    feedback.classList.add('show');
+    if(hits === 0){
+      feedback.textContent = '未找到与“' + q + '”相关的剧集或资讯，试试“老井”“账本”“嫁妆”等关键词。';
+    }else{
+      feedback.textContent = '找到 ' + hits + ' 条与“' + q + '”相关的内容，已在上方列表中筛选显示。';
+    }
+  }
+  searchBtn.addEventListener('click', runSearch);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); runSearch(); }
+  });
+  searchInput.addEventListener('input', function(){
+    if(!searchInput.value.trim()){ runSearch(); }
+  });
+
+  /* 分类筛选 */
+  var pills = Array.prototype.slice.call(document.querySelectorAll('.filter-bar .pill'));
+  var cats = Array.prototype.slice.call(document.querySelectorAll('.cat-item'));
+  var emptyTip = document.getElementById('filterEmpty');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#featured .card'));
+
+  function applyFilter(filter){
+    var visible = 0;
+    cards.forEach(function(card){
+      var tagEl = card.querySelector('.card-tag');
+      var tag = tagEl ? tagEl.textContent.trim() : '';
+      var show = (filter === 'all') || (tag === filter);
+      card.style.display = show ? '' : 'none';
+      if(show){ visible++; }
+    });
+    pills.forEach(function(p){
+      p.classList.toggle('active', p.getAttribute('data-filter') === filter);
+    });
+    cats.forEach(function(c){
+      c.classList.toggle('active', c.getAttribute('data-filter') === filter);
+    });
+    if(visible === 0){ emptyTip.classList.add('show'); }
+    else{ emptyTip.classList.remove('show'); }
+  }
+
+  pills.forEach(function(p){
+    p.addEventListener('click', function(){
+      applyFilter(p.getAttribute('data-filter'));
+    });
+  });
+  cats.forEach(function(c){
+    c.addEventListener('click', function(){
+      applyFilter(c.getAttribute('data-filter'));
+      var target = document.getElementById('categories');
+      if(target){ target.scrollIntoView({behavior:'smooth', block:'start'}); }
+    });
+  });
+
+  /* 左侧频道高亮 */
+  var channelLinks = Array.prototype.slice.call(document.querySelectorAll('.channels a'));
+  channelLinks.forEach(function(a){
+    a.addEventListener('click', function(){
+      channelLinks.forEach(function(x){ x.classList.remove('active'); });
+      a.classList.add('active');
+    });
+  });
+})();
+</script>
+</body>
+                                                                                           </html>
